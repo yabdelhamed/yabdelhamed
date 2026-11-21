@@ -30,14 +30,7 @@ That's where the C and Linux side comes from.
 
 **Open source**
 
-- [curl](https://github.com/curl/curl/pull/24075) - accept a zero `tsize` in TFTP OACK (merged)
-- [Next.js](https://github.com/vercel/next.js/pull/102154) - reject build ids that contain a slash
-- [Prisma](https://github.com/prisma/orm/pull/31129) - report SQLite's bind parameter limit in the libsql adapter
-- [Valkey](https://github.com/valkey-io/valkey/pull/5536) - skip `CONFIG REWRITE` in Sentinel for instances without a config file
-- [Moby (Docker)](https://github.com/moby/moby/pull/54254) - close the client's response body when a request fails
-- [yay](https://github.com/Jguer/yay/pull/3040) - show the real PKGBUILD diff when `AUR_SEEN` is missing
-- [Testcontainers](https://github.com/testcontainers/testcontainers-node/pull/1662) - run lifecycle hooks when a container is reused
-- [OCA](https://github.com/pulls?q=is%3Apr+author%3Ayabdelhamed+org%3AOCA) - Odoo 20 migrations: `stock_available`, `account_invoice_merge`, `base_ubl`, `server_action_navigate`, `rpc_helper` and more
+- [curl](https://github.com/curl/curl/pull/24075) - accept a zero `tsize` in TFTP OACK
 
 **Projects**
 
