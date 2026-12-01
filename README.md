@@ -31,6 +31,7 @@ That's where the C and Linux side comes from.
 **Open source**
 
 - [curl](https://github.com/curl/curl/pull/24075) - accept a zero `tsize` in TFTP OACK
+- [prisma](https://github.com/prisma/orm/pull/31129) - use SQLite's real bind parameter limit for local libSQL databases instead of a fixed 999
 
 **Projects**
 
